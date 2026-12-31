@@ -25,7 +25,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　だから、北条さんと呼ばれても、何だかしっくり来ません。",
-		   NULL, "Eu ainda não me acostumei em ser chamada de \"Houjou-san\".", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Eu ainda não me acostumei a ser chamada de \"Houjou-san\".", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
@@ -65,7 +65,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　離婚している時に聞くと、泣かれました。",
-		   NULL, "Quando eu perguntei depois de que ela se divorciou, ela chorou.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Quando eu perguntei depois de ela se divorciou, ela chorou.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
@@ -83,7 +83,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　多分、私は結婚しないと思います。",
-		   NULL, "Talvez eu nunca case.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Talvez eu nunca me case.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
@@ -132,7 +132,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　私に、あんたなんか生まなければと言ってくれます。",
-		   NULL, "Ela me disse que eu não deveria ter nascido.", Line_Normal);
+		   NULL, "Ela me dizia que eu não deveria ter nascido.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
@@ -183,7 +183,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　私に、お前に食わせてやる食費はないと言って、物を投げつけたり、ベランダに追い出して鍵を閉めたりします。",
-		   NULL, "Eles diziam que não tinham dinheiro para me alimentar, jogavam coisas em mim e me trancavam do lado de fora da varanda.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Eles diziam que não tinham dinheiro para me alimentar, jogavam coisas em mim e me trancavam do lado de fora, na varanda.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode) == 0) { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
@@ -191,7 +191,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　でも、それは昔のことなんだから忘れていいんですよと言われました。",
-		   NULL, "Me disseram que eu poderia esquecer deles porque eram coisas do passado.", Line_WaitForInput);
+		   NULL, "Me disseram que eu poderia me esquecer deles porque eram coisas do passado.", Line_WaitForInput);
 	OutputLine(NULL, "多分、別の学校の先生だったと思います。",
 		   NULL, " Acho que foi algum professor de outra escola.", Line_Normal);
 	ClearMessage();
@@ -223,7 +223,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　家庭裁判所とか離婚調停とか夜逃げとか養育費とか、すぐそういう話になるに違いありません。",
-		   NULL, "Então vai ser as mesmas coisas de novo como o tribunal de família, a mediação de divórcio, um voo noturno, e a pensão alimentícia.", GetGlobalFlag(GLinemodeSp));
+		   NULL, "Então vai ser as mesmas coisas de novo como o tribunal de família, a mediação de divórcio, uma fuga no meio da noite, e a pensão alimentícia.", GetGlobalFlag(GLinemodeSp));
 	if (GetGlobalFlag(GADVMode)) { ClearMessage(); } else { OutputLineAll(NULL, "\n", Line_ContinueAfterTyping); }
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
@@ -280,7 +280,7 @@ void main()
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
 	OutputLine(NULL, "　私が邪魔だという理由がやっと少しだけわかりました。",
-		   NULL, "Acho que finalmente entendi porque sou um obstáculo para ela.", Line_Normal);
+		   NULL, "Acho que finalmente entendi por que sou um obstáculo para ela.", Line_Normal);
 	ClearMessage();
 
 	if (GetGlobalFlag(GADVMode)) { OutputLineAll("", NULL, Line_ContinueAfterTyping); }
